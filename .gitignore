@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+.vibe/
+.cursor/
+.worktrees/
+worktrees/
+coverage/
+*.log
+.pnpm-store
